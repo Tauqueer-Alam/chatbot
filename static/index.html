@@ -1,0 +1,59 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aster · AI chat</title>
+<link rel="stylesheet" href="/static/style.css">
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true">
+<symbol id="flower" viewBox="-50 -50 100 100">
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(0)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(30)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(60)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(90)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(120)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(150)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(180)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(210)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(240)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(270)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(300)" fill="currentColor"/>
+<ellipse rx="8" ry="24" cy="-24" transform="rotate(330)" fill="currentColor"/>
+<circle r="10" fill="currentColor"/></symbol>
+<symbol id="bubble" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.4-5A9 9 0 1 1 21 11.5Z"/></symbol>
+</svg>
+<button id="shade" aria-label="Close history"></button>
+<aside>
+<div class="brand"><svg><use href="#flower"/></svg>Aster</div>
+<button id="new"><svg><path d="M12 5v14M5 12h14"/></svg>New chat</button>
+<h2>Recent chats</h2>
+<nav></nav>
+<footer><span></span>Powered by Gemini</footer>
+</aside>
+<main>
+<header><button id="menu" aria-label="Toggle history"><svg><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16"/></svg></button><strong id="title">New chat</strong></header>
+<section>
+<div id="welcome">
+<svg class="mark"><use href="#flower"/></svg>
+<h1>How can I help today?</h1>
+</div>
+<div id="messages" role="log"></div>
+<div id="controls">
+<form>
+<textarea rows="2" maxlength="12000" placeholder="Ask Aster anything..." aria-label="Message"></textarea>
+<div class="bar"><small>Shift + Enter for a new line</small><button id="send" aria-label="Send message" disabled><svg><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></div>
+</form>
+<div id="suggestions">
+<button data-prompt="Help me write a clear email about "><svg><path d="m4 16 13-13 4 4-13 13-5 1zM14 6l4 4"/></svg>Help me write</button>
+<button data-prompt="Brainstorm five creative ideas for "><svg><path d="M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4"/></svg>Brainstorm</button>
+<button data-prompt="Explain in simple terms how "><svg><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7"/></svg>Explain a topic</button>
+<button data-prompt="Help me debug this code:&#10;"><svg><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/></svg>Code</button>
+</div>
+<div role="alert"></div>
+</div>
+</section>
+</main>
+</body></html>
